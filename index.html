@@ -139,8 +139,7 @@
   .week-strip{max-width:1040px; margin:2.8rem auto 2.6rem; text-align:center;}
   .week-strip .eyebrow{margin-bottom:1rem;}
   .week-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
-  .week-item{display:block; padding:1.1rem 1.2rem; border:1px solid rgba(217,164,65,.35); border-radius:var(--radius); background:rgba(241,232,216,.05); text-align:center; transition:border-color .2s ease, transform .2s ease;}
-  .week-item:hover{border-color:var(--gold); transform:translateY(-3px);}
+  .week-item{display:block; padding:1.1rem 1.2rem; border:1px solid rgba(217,164,65,.35); border-radius:var(--radius); background:rgba(241,232,216,.05); text-align:center; }
   .week-item strong{display:block; font-family:'Cinzel',serif; font-size:1.1rem; color:var(--gold-light,#e8bf6a); margin-bottom:.25rem;}
   .week-item span{display:block; font-size:.92rem; color:var(--cream);}
   .week-item em{display:block; font-style:normal; font-family:'IBM Plex Mono',monospace; font-size:.74rem; color:var(--cream-dim); margin-top:.35rem;}
@@ -475,9 +474,9 @@
     <div class="week-strip">
       <span class="eyebrow">This week at the Tavern</span>
       <div class="week-grid">
-        <a href="#specials" class="week-item"><strong>Taco Tuesday</strong><span>$0.99 tacos</span><em>Tuesdays · until 10pm</em></a>
-        <a href="#specials" class="week-item"><strong>Karaoke Wednesday</strong><span>99&cent; wings &amp; $3 Rumple Minze</span><em>Wednesdays · karaoke at 9pm</em></a>
-        <a href="#specials" class="week-item"><strong>Weekend Brunch</strong><span>Chicken &amp; waffles &amp; mimosa pitchers</span><em>Sat &amp; Sun · 11am&ndash;2pm</em></a>
+        <div class="week-item"><strong>Taco Tuesday</strong><span>$0.99 tacos</span><em>Tuesdays · until 10pm</em></div>
+        <div class="week-item"><strong>Karaoke Wednesday</strong><span>99&cent; wings &amp; $3 Rumple Minze</span><em>Wednesdays · karaoke at 9pm</em></div>
+        <div class="week-item"><strong>Weekend Brunch</strong><span>Chicken &amp; waffles &amp; mimosa pitchers</span><em>Sat &amp; Sun · 11am&ndash;2pm</em></div>
       </div>
     </div>
     <div class="hero-photos" id="heroPhotos">
