@@ -30,6 +30,7 @@
   }
   *{box-sizing:border-box;}
   html{scroll-behavior:auto;}
+  #top{scroll-margin-top:120px;}
   body{
     margin:0;
     background:var(--paper);
@@ -863,9 +864,14 @@
     showPage(id, id === 'careers' ? 'careers' : null);
     try { history.pushState(null, '', '#' + id); } catch(err) {}
   }));
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch(e){}
   window.addEventListener('hashchange', route);
   window.addEventListener('popstate', route);
   route();
+  window.addEventListener('load', () => {
+    let id = 'top'; try { id = (location.hash || '#top').slice(1); } catch(e){}
+    if (id === 'top') { try { window.scrollTo({top:0, left:0, behavior:'instant'}); } catch(e){} }
+  });
 
   document.querySelectorAll('.tab-btn').forEach(btn => {
     btn.addEventListener('click', () => {
